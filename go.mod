@@ -1,4 +1,4 @@
-module github.com/xmidt-org/haelu
+module github.com/rdkcentral/haelu
 
 go 1.23.4
 
