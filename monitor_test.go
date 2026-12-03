@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
+	"github.com/rdkcentral/chronon"
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/chronon"
 )
 
 type MonitorTestSuite struct {
