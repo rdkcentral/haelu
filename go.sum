@@ -1,8 +1,8 @@
+github.com/rdkcentral/chronon v0.1.17 h1:UvB1U7WMLYcY91H49hXRS5oNIhqUctwgFBmrEc0bz80=
+github.com/rdkcentral/chronon v0.1.17/go.mod h1:5YKbczXD23NG/cWo8pm4cd/zV95EGm0nHHjmIUxeIi8=
 github.com/stretchr/objx v0.5.3 h1:jmXUvGomnU1o3W/V5h2VEradbpJDwGrzugQQvL0POH4=
 github.com/stretchr/objx v0.5.3/go.mod h1:rDQraq+vQZU7Fde9LOZLr8Tax6zZvy4kuNKF+QYS+U0=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
-github.com/xmidt-org/chronon v0.1.16 h1:xLcUO/y/+3Zpl2isYSHyQzM76NNaNJTAwXOq74f4b4M=
-github.com/xmidt-org/chronon v0.1.16/go.mod h1:EvhpdKGQtWk1Q4lKy8ymDa0oVoqa931Be7sc7Uf0Jek=
 go.yaml.in/yaml/v3 v3.0.5 h1:N6y/pJk8buWs9NY5ERU2HSMfm+IuD/OtfdAnq6kESPw=
 go.yaml.in/yaml/v3 v3.0.5/go.mod h1:HVTZu1O7/Vkt2N+BFy8Zza+lnLsABggaTM2ZpNIGuKg=

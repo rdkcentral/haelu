@@ -6,7 +6,7 @@ package haelu
 import (
 	"time"
 
-	"github.com/xmidt-org/chronon"
+	"github.com/rdkcentral/chronon"
 )
 
 // fakeTimer creates a fake, controllable newTimer closure
