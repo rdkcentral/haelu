@@ -1,0 +1,28 @@
+version = 1
+SPDX-PackageName = "haelu"
+SPDX-PackageSupplier = "John Bass <john_bass2@cable.comcast.com>"
+SPDX-PackageDownloadLocation = "https://github.com/rdkcentral/haelu"
+
+[[annotations]]
+path = ["go.mod", "go.sum"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2025 Comcast Cable Communications Management, LLC"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["**.yml", "**.md"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2025 Comcast Cable Communications Management, LLC"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ".gitignore"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2025 Comcast Cable Communications Management, LLC"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = "status_string.go"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2025 Comcast Cable Communications Management, LLC"
+SPDX-License-Identifier = "Apache-2.0"
