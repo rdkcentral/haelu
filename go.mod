@@ -3,7 +3,7 @@ module github.com/rdkcentral/haelu
 go 1.23.4
 
 require (
-	github.com/rdkcentral/chronon v0.1.17
+	github.com/rdkcentral/chronon v0.1.18
 	github.com/stretchr/testify v1.12.1
 )
 
